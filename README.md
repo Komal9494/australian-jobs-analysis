@@ -93,6 +93,10 @@ python3 scripts/analysis.py
 Output files will be saved to the `output/` folder automatically.
 
 ## Dataset
+## Live Dashboard
+
+View the interactive Tableau Public dashboard here:
+[Data Analyst Job Market Analysis — Tableau Public](https://public.tableau.com/views/DataAnalystJobMarketAnalysis_17812668687240/DataAnalystJobMarketAnalysis2253GlassdoorListings)
 
 Source: [Data Analyst Jobs — Glassdoor (Kaggle)](https://www.kaggle.com/datasets/andrewmvd/data-analyst-jobs)
 Records: 2,253 job listings
